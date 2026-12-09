@@ -1,0 +1,9 @@
+"service_id";"service_name";"category";"typical_fee_pkr"
+1;"IT Audit";"Risk";1800000
+2;"Internal Controls Review";"Risk";1500000
+3;"Cybersecurity Assessment";"Technology";2500000
+4;"Data Analytics Dashboard";"Technology";2000000
+5;"Process Automation";"Technology";2800000
+6;"ERP Advisory";"Technology";3500000
+7;"AI Readiness Assessment";"AI";2200000
+8;"Risk Advisory";"Risk";2000000
