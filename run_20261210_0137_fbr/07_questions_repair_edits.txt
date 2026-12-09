@@ -1,0 +1,10 @@
+<<<FIND
+* **PRAL / PSW Data Extraction SLAs:** Answered by PDF page 85, TOR 5.4. Electronic data extracts must be provided within three working days of requisition or within the time period extended by FBR.
+>>>REPLACE
+* **PRAL / PSW Data Extraction Timeline:** Answered by PDF page 85, TOR 5.4. Electronic data extracts must be provided within three working days of requisition or within the time period extended by FBR.
+<<<END
+<<<FIND
+| **TOR 4.1:** Customs duty, regulatory duty, additional customs duty, sales tax, FED, income tax, petroleum levy, cess recalculation | Section 2, Section 4 | Covered | Audit programs and testing templates (form not stated in the RFP SUMMARY) | Indirect-Tax Specialist |
+>>>REPLACE
+| **TOR 4.1:** Customs duty, regulatory duty, additional customs duty, sales tax, federal excise duty, income tax, petroleum levy, cess recalculation | Section 2, Section 4 | Covered | Audit programs and testing templates (form not stated in the RFP SUMMARY) | Indirect-Tax Specialist |
+<<<END

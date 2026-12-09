@@ -1,0 +1,12 @@
+<<<FIND
+        └─► Access Obstructed ──► Immediate Section 7.2 Escalation to Customs Authorities
+>>>REPLACE
+        └─► Access Obstructed ──► Immediate TOR 7.2 Escalation to Customs Authorities
+<<<END
+<<<FIND
+Working papers are electronically indexed, secured via [PROPOSED: AES-256 encrypted storage media; team to confirm], and retained for ten years (PDF page 85, TOR 5.4; PDF page 86, TOR 7.4).
+>>>REPLACE
+Field personnel comply with site safety and security rules, carry FBR-issued identification, and use required PPE; unsafe work stops immediately and is reported, and no tank entry or hazardous sampling is conducted without competent site approval and safeguards (PDF page 87, TOR 9.4).
+
+Working papers are electronically indexed, secured via [PROPOSED: AES-256 encrypted storage media; team to confirm], and retained for ten years (PDF page 85, TOR 5.4; PDF page 86, TOR 7.4).
+<<<END

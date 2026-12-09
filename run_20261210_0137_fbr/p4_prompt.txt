@@ -1,0 +1,730 @@
+Prepare two INTERNAL working documents for the bid team (not for the client).
+
+A) Client Clarification Questions (to submit via the official portal before the clarification deadline):
+- Base them on genuine ambiguities, missing annexures or tolerances, data SLAs and operational risks identified in the RFP SUMMARY and the INTERNAL NOTES.
+- Before writing a question, check the RFP SUMMARY: if the RFP already answers it (including precedence clauses such as "the data sheet prevails"), do NOT ask it; list it instead under "Already answered by the RFP" with the clause.
+- Number the questions, keep each to one crisp formal sentence, and cite the relevant RFP/TOR clause.
+- Use only facts from the RFP SUMMARY. Do not add formalities (notarisation, stamp paper, affidavits), tools, agencies or abbreviations that the RFP SUMMARY does not mention. Write registrations, forms and authorities exactly as the RFP SUMMARY writes them; never expand an abbreviation yourself or name a body the summary does not name.
+- If the RFP answers a point only partly, say what it does state and ask only about the remaining gap.
+- Keep wording neutral and non-leading: ask, do not propose a remedy, mechanism or answer inside the question.
+
+B) Comprehensive RFP Compliance & Action Matrix (Markdown table):
+Columns: `RFP Clause / Requirement | Proposal Section | Status (Covered / Partly / Missing) | Exact Manual Input / Form Needed | Owner Role`
+Cite only clauses and forms that appear in the RFP SUMMARY; if the form for an item is not stated, write "form not stated in the RFP SUMMARY".
+Write symbols as characters (≥), never LaTeX.
+
+RFP SUMMARY:
+### 1. Client, Industry, RFP Reference, and Procurement Method
+
+* **Client / Procuring Agency:** Federal Board of Revenue (Revenue Division/Federal Board of Revenue (FBR)) (PDF page 4, Procurement Notice, Clause 1; PDF page 17, BDS Clause Number 1; PDF page 79, Item 1).
+* **Industry:** Public Sector / Tax and Customs Administration / Financial Audit & Assurance Services (PDF page 4, Procurement Notice, Clause 1; PDF page 83, TOR 1.1–1.3).
+* **RFP Reference:** 
+  * "P173328" (PDF page 4, Procurement Notice, Clause 1; PDF page 17, BDS Clause Number 1).
+  * "RFP 4(4)-S(Admn)/2026" (PDF page 88, FP 1; PDF page 90, GCC Clause 1.19).
+* **Procurement Method:** Single Stage-Two Envelope Procedure of Principal Method of Procurement (i.e. Open Competitive Bidding) adopting Least Cost Based Selection (LCBS) Technique in line with the Public Procurement Rules, 2026 (PDF page 4, Procurement Notice, Clause 3; PDF page 20, BDS Clause Number 15; PDF page 79, Item 3).
+
+---
+
+### 2. Scope of Work (Lot 5: Private Bonded Warehouses Sindh and Balochistan)
+
+#### In-Scope:
+* **Indicative Site Coverage:** 72 sites / jobs in Sindh and Balochistan (PDF page 24; PDF page 27; PDF page 82, Section 6).
+* **Historical Audit Period:** 1 July 2023 to 30 June 2026, including procedures over opening balances at 1 July 2023 (PDF page 83, TOR 3.4).
+* **Bridging Procedures:** Physical verification during fieldwork; movements after 30 June 2026 used to bridge current count to historical closing balance (PDF page 83–84, TOR 3.4).
+* **Closed / De-licensed Sites:** Closed or de-licensed sites whose historical operations fall within the defined audit universe (PDF page 83, TOR 3.3).
+* **Revenue Verification (TOR 4.1):** Verify applicable customs duty, regulatory duty, additional customs duty, sales tax, federal excise duty, income tax, petroleum levy, cess and other levies on relevant transactions. Test valuation, classification, exemptions, exchange rates and applicable legal dates using legislation effective for the transaction. Quantify principal exposure and separately identify potential surcharge and penalties. Reconcile amounts already assessed, paid, stayed or litigated (PDF page 84, TOR 4.1).
+* **Inventory Reconciliation (TOR 4.2):** Reconcile physical quantities with WeBOC bond registers, warehouse records, into-bond/ex-bond/transfer/export GDs, gate passes, delivery orders, weighment records and ERP/accounting records. Prepare warehouse, product and GD-level movement bridges using consistent units and timestamps. Reconcile current count through subsequent movements to 30 June 2026 and through the three-year period to 1 July 2023. Test opening balances using source records, prior reports and alternative evidence; disclose unsupported balances and limitations (PDF page 84, TOR 4.2).
+* **Irregularities and Removals (TOR 4.3):** Identify instances of unauthorised or illegal removal, substitution, pilferage, mis-declaration of description, quantity, value or origin, expiry of warehousing period without clearance, unauthorised manufacturing or processing in bond, and other irregularities, with quantified potential revenue impact and identification of responsible persons where evidence permits (PDF page 84, TOR 4.3).
+* **Transaction Testing (TOR 4.4):** Examine imports, storage, bond-to-bond transfers, ex-bond clearances, exports, re-exports, transhipments, sales in bond, destruction/disposal and related transactions and records for proper accounting, sequencing, documentary support and regulatory compliance, including validity, adequacy and enforcement of bonds, bank guarantees, insurance guarantees and post-dated cheques securing deferred revenue (PDF page 84, TOR 4.4).
+* **Controls Assessment (TOR 4.5):** Assess design and operating effectiveness of inventory controls, record-keeping systems, gate controls, security and CCTV, weighbridge and tank records, segregation of duties, access controls to WeBOC and warehouse IT systems, and supervisory arrangements of Customs staff posted at the warehouse; rate control gaps by severity (PDF page 84, TOR 4.5).
+* **Compliance Review (TOR 4.7):** Review compliance with Customs Act, 1969 (in particular Chapter XI), Customs Rules, 2001, applicable SROs, Public Notices, Standing Orders, Customs General Orders, licence conditions, warehousing-period and extension requirements, and other regulatory instructions issued by FBR and licensing Collectorate; report non-compliances warehouse-wise (PDF page 84, TOR 4.7).
+* **Reporting (TOR 4.8):** Prepare inception report, fortnightly progress reports, warehouse-wise draft audit reports with evidence schedules, immediate exception reports for material irregularities as detected, and a consolidated final report for the Lot together with a management-response matrix (PDF page 84, TOR 4.8).
+* **Recommendations (TOR 4.9):** Recommend measures to strengthen customs controls, improve operational efficiency (including through IoT-based monitoring, automatic tank gauging integration, weighbridge and CCTV integration with WeBOC/PACE), rationalise licensing and security requirements, and mitigate compliance and revenue risks (PDF page 84, TOR 4.9).
+* **AEO Alignment (TOR 4.10):** Recommend the manner in which existing bonded warehouses may be aligned with, or transitioned to, the AEO regime, including criteria, control standards and a phased roadmap (PDF page 85, TOR 4.10).
+* **Follow-up Support (TOR 4.11 & Section 6):** Provide report clarification, authenticated evidence extracts, and reasonable witness assistance in adjudication, appellate or criminal proceedings arising from accepted findings for twelve months after final acceptance, at no additional fee within original findings and retained evidence (PDF page 82, Section 6; PDF page 85, TOR 4.11).
+
+#### Out-of-Scope:
+* **POL Stock Verification Specifics (TOR 4.6):** Prescribed only for Lots 1 and 2 (PDF page 84, TOR 4.6).
+* **General Financial Statement Audit:** No general financial-statement opinion is required by this TOR; ISAs apply only to any expressly identified financial-statement audit component (PDF page 85, TOR 5.1).
+* **Enforcement, Recovery, and Judicial Outcomes:** The Consultant shall not impose recovery, seize goods, stop clearances, invoke guarantees, or guarantee a judicial or adjudicatory outcome; legal recoverability, personal culpability, penalties and enforcement remain determinations of competent authorities (PDF page 85, TOR 5.5; PDF page 87, TOR 10.4).
+* **Production-System Write Access:** No unapproved production-system write access is permitted (PDF page 87, TOR 10.3).
+* **Tank Entry / Hazardous Sampling:** No tank entry or hazardous sampling is authorised without competent site approval and required safeguards (PDF page 87, TOR 9.4).
+* **Excluded Post-Acceptance Services:** Fresh fieldwork, new audit periods, unrelated investigations, substantive new analyses, or unrelated assignments added by an operational instruction (PDF page 82, Section 6; PDF page 85, TOR 4.11).
+
+---
+
+### 3. Deliverables
+
+(Source: PDF page 82, Section 6.1; PDF page 85, TOR 6; PDF page 89, FP 4)
+
+| ID | Deliverable | Due Date | Minimum Contents |
+| :--- | :--- | :--- | :--- |
+| **D1** | Inception report | Day 10 from commencement | Confirmed baseline, cut-off protocol, risk and audit plan, sampling, templates, data requests, teams and safety plan. |
+| **D2** | Progress reports | Every 14 days | Site coverage, work completed, emerging findings, inputs, access constraints and corrective schedule. |
+| **D3** | Immediate exception reports | Within 48 hours; urgent initial escalation immediately | Material irregularity, evidence, estimated exposure and recommended action by competent authorities. |
+| **D4** | Interim report | Day 45 from commencement | Findings for at least 50 percent of lot warehouses and agreed risk/workload coverage. |
+| **D5** | Warehouse draft reports | Day 75 from commencement | Reconciliation, findings, evidence, revenue exposure, control ratings and proposed actions; responses solicited. |
+| **D6** | Final warehouse reports and consolidated report | Day 90 from commencement | Final findings, response/rejoinder matrix, revenue register, risk ranking, recommendations, AEO roadmap, evidence and working-paper index. Accompanied by warehouse-wise final reports. |
+| **D7** | Presentation | Within seven days after D6 | Presentation to Member (Customs-Operations), Chairman FBR or designated officers. |
+
+*Note on Deliverable Submissions:* Submit three hard copies, editable Word/Excel files and signed PDF versions through the approved secure channel. FBR shall provide one consolidated set of acceptance comments within 14 days; the Consultant shall address them within seven days (PDF page 85, TOR 6).
+
+---
+
+### 4. Timeline and Deadlines
+
+* **Pre-Bid Meeting:** Tuesday, November 3, 2026 at 11:00 AM PST; Venue: FBR HQ G-5/1; Zoom link provided (PDF page 17, BDS Clause Number 2).
+* **Clarification Deadline:** Friday, November 13, 2026 through EPADS v2.0 with a copy to provided email (PDF page 17, BDS Clause Number 2; PDF page 79, Item 4).
+* **Proposal Submission Deadline:** Monday, November 16, 2026 at 11:00 AM PST (PDF page 4, Clause 6; PDF page 19, BDS Clause Number 13; PDF page 79, Item 13).
+* **Technical Proposal Opening Date & Time:** Monday, November 16, 2026 at 11:30 AM PST on EPADS v2.0 / Room 358, Third Floor, FBR House (PDF page 4, Clause 6; PDF page 19, BDS Clause Number 14; PDF page 79, Item 14).
+* **Proposal Validity:** 180 days from submission deadline (PDF page 18, BDS Clause Number 5; PDF page 79, Item 7; PDF page 88, FP 1). Bid guarantee validity must extend at least 28 additional days beyond proposal validity (PDF page 79, Item 7).
+* **Commencement Notice:** Notice to commence issued within 15 days after contract signing (PDF page 80, Item 20; PDF page 86, TOR 8.1).
+* **Execution Duration:** 90-day main assignment from the notified commencement date (submissions D1–D6) (PDF page 80, Item 20; PDF page 82, Section 6; PDF page 86, TOR 8.1). Presentation (D7) is within 7 days after D6 (PDF page 82, Section 6.1; PDF page 86, TOR 8.1).
+* **Post-Acceptance Support:** Clarification of findings, evidence support, and witness assistance for 12 months after final acceptance (PDF page 80, Item 20; PDF page 82, Section 6; PDF page 85, TOR 4.11; PDF page 86, TOR 8.1).
+
+---
+
+### 5. Mandatory Eligibility & Submission Requirements
+
+(Source: PDF pages 21–22; PDF page 79, Items 8, 11, 12; PDF page 81, Section 4)
+
+1. **Required Registrations:** Active taxpayer status; NADRA CITIZENSHIP (CNIC/NICOP); FBR (NTN); FBR (GSTN) (PDF page 21).
+2. **ICAP Registration and Practice:** CA firm registered with ICAP; valid practice authorisation for the responsible signing professional(s). Evidence: Registration, practising certificates and partner list (PDF page 22; PDF page 81, Criterion 1).
+3. **Quality Control:** Satisfactory valid ICAP QCR rating on the submission date. Evidence: Rating letter or current official listing (PDF page 21; PDF page 81, Criterion 2).
+4. **Professional Practice:** At least 10 years of continuous professional practice. Evidence: Registration history and constitution/partnership evidence (PDF page 21; PDF page 81, Criterion 3).
+5. **Partners:** At least five full-time partners, including at least three FCAs. Evidence: Current ICAP listing and firm declaration (PDF page 21; PDF page 81, Criterion 4).
+6. **Tax Compliance:** Valid NTN, active taxpayer status and legally applicable sales-tax-on-services registrations for proposed service delivery. Evidence: Certificates, ATL evidence and jurisdictional explanation (PDF page 21; PDF page 81, Criterion 5).
+7. **Legal and Professional Standing:** No operative debarment, suspension or professional restriction making the bidder ineligible; disclose material sanctions and proceedings. Evidence: Form TP-8 and supporting details (PDF page 21; PDF page 81, Criterion 6).
+8. **Independence:** No disqualifying conflict for the relevant lot under ITB 27. All relevant relationships and network entities disclosed. Evidence: Form TP-7 with lot-specific entity schedule (PDF page 22; PDF page 81, Criterion 7).
+9. **Completed Assignments:** At least three completed audit, forensic, stock-verification or compliance-review engagements during the seven years before closing for government, public-sector, multilateral or listed-company clients. Evidence: Form TP-3, completion/acceptance evidence and verifiable references (PDF page 22; PDF page 81, Criterion 9).
+10. **POL Capability (Lots 1 and 2 only):** Access to petroleum measurement expertise, calibrated equipment and competent tank-gauging/custody-transfer support (PDF page 22; PDF page 81, Criterion 10) *(Note: Not applicable to Lot 5)*.
+11. **Required Submissions:** Authority of signatory, signed proposal, required bid security and Integrity Pact. Evidence: Technical forms (TP-1 to TP-11), signed CVs and availability, authority/JV evidence, security scan, and instruments (PDF page 22; PDF page 79, Item 8; PDF page 81, Criterion 11).
+12. **Minimum Team:** All minimum key personnel and credible field coverage for the lot; distinct committed teams for permitted simultaneous awards. Evidence: Form TP-5, Form TP-6, and Form TP-10 (PDF page 22; PDF page 81, Criterion 12).
+13. **Bid Security Instrument Delivery:** Monetary bid security of PKR 500,000 for Lot 5; upload scan on EPADS and deliver original physical instrument to Room 506, Fifth Floor, FBR House by closing (PDF page 19, BDS 11, 13; PDF page 24; PDF page 79, Items 11, 12).
+14. **Envelope Separation:** Technical and financial proposals uploaded separately on EPADS v2.0; no assignment price or remuneration rates in the technical envelope (PDF page 79, Items 8, 10, 12; PDF page 88).
+
+---
+
+### 6. Evaluation Criteria, Sub-Components, and Weights
+
+(Source: PDF pages 20, 23–25; PDF pages 79–80, Items 15, 16; PDF pages 82–83, Sections 5.1–5.3)
+
+* **Technical Evaluation %:** 100 (PDF page 23)
+* **Total Technical Marks:** 100 (PDF page 23; PDF page 82, Section 5.2)
+* **Overall Passing Marks:** 70 (PDF page 23; PDF page 79, Item 15; PDF page 82, Section 5.2)
+* **Category Threshold:** At least 50 percent in each of the seven categories (PDF page 79, Item 15; PDF page 82, Section 5.2).
+
+#### Detailed Scoring Breakdown:
+
+* **Category 1: General experience of the CA firm (Maximum: 10 marks; Minimum: 5 marks)**
+  * Continuous professional practice: 
+    * 10 years = 5 marks
+    * 11 years = 6 marks
+    * 12 years = 7 marks
+    * 13 years = 8 marks
+    * 14 years = 9 marks
+    * 15 or more years = 10 marks.
+    * *Fewer than ten years fails mandatory eligibility. For a JV, use the lead member’s qualifying practice history; do not add overlapping years.* (PDF pages 23, 82).
+
+* **Category 2: Specific experience with government public-sector and regulatory clients (Maximum: 10 marks; Minimum: 5 marks)**
+  * Count distinct completed relevant engagements for Federal/Provincial Government, public-sector or regulatory clients within seven years:
+    * one = 5 marks
+    * two = 6 marks
+    * three = 7 marks
+    * four = 8 marks
+    * five = 9 marks
+    * six or more = 10 marks.
+    * *Separate annual periods under one continuing engagement count once unless separately contracted and completed.* (PDF pages 23, 82).
+
+* **Category 3: Specific experience in customs inventory stock verification and relevant sectors (Maximum: 20 marks; Minimum: 10 marks)**
+  * Count completed engagements involving customs/excise compliance, bonded warehousing, ports/terminals, physical inventory reconciliation, stock verification or supply-chain revenue verification within seven years:
+    * one = 5 marks
+    * two = 8 marks
+    * three = 10 marks
+    * four = 12 marks
+    * five = 14 marks
+    * six = 16 marks
+    * seven = 18 marks
+    * eight or more = 20 marks.
+    * *For Lots 1 and 2 at least one qualifying engagement must include petroleum quantities, downstream petroleum inventory or terminal/OMC/refinery stock reconciliation; otherwise this category scores zero. A routine financial statement audit counts only where the claimed specialist procedures are evidenced.* (PDF pages 23–24, 82).
+
+* **Category 4: Experience with multilateral and corporate clients (Maximum: 10 marks; Minimum: 5 marks)**
+  * Distinct completed relevant audit, assurance, forensic, compliance or inventory engagements for UN agencies, MDB-financed projects or corporate clients:
+    * one = 5 marks
+    * two = 6 marks
+    * three = 7 marks
+    * four = 8 marks
+    * five = 9 marks
+    * six or more = 10 marks.
+    * *Disclose client, scope, period and completion evidence. Corporate includes listed and unlisted incorporated businesses.* (PDF pages 24, 83).
+
+* **Category 5: Adequacy and quality of methodology work plan and management approach (Maximum: 20 marks; Minimum: 10 marks)**
+  * Five components, each worth 4 marks:
+    * (a) assignment understanding, legal criteria and risk assessment;
+    * (b) historical stock reconciliation, revenue testing, sampling and data analytics;
+    * (c) physical verification and POL measurement or non-POL inventory procedures;
+    * (d) deployment, geographic coverage, 90-day delivery and access dependencies;
+    * (e) evidence, independence, safety, data security and independent quality review.
+  * *Component Qualitative Rating Scale (out of 4 marks each):*
+    * Excellent (4 marks): Complete, lot-specific and operationally detailed; clearly linked procedures, resources, evidence and dependencies; no significant gap.
+    * Very good (3 marks): Addresses all material matters with credible procedures and deployment; minor gaps do not undermine delivery.
+    * Good (2 marks): Adequately addresses core requirements but lacks detail or integration in some areas.
+    * Fair (1 mark): Partially addresses the requirement; significant detail or feasibility weaknesses.
+    * Poor (0 marks): Absent, generic, unsupported or not responsive to the component.
+    * *Sum the five component marks to a maximum of 20. A material omission of the TOR remains a responsiveness issue.* (PDF pages 24, 83).
+
+* **Category 6: Engagement Partner qualifications and competence (Maximum: 15 marks; Minimum: 7.5 marks)**
+  * Mandatory baseline: FCA with at least 15 years post-qualification experience and at least three led public-sector or forensic engagements.
+  * Qualification:
+    * FCA = 5 marks
+    * FCA plus relevant recognised forensic, assurance or analytics specialisation = 6 marks
+  * Relevant post-qualification experience:
+    * 15-17 years = 2 marks
+    * 18-20 years = 3 marks
+    * above 20 years = 4 marks
+  * Led comparable/public-sector/forensic engagements:
+    * three = 2.5 marks
+    * four = 3.5 marks
+    * five or more = 5 marks
+  * *Sum maximum 15; category minimum 7.5. Evidence includes membership, CV and engagement roles.* (PDF pages 24–25, 83).
+
+* **Category 7: Audit team qualifications and competence (Maximum: 15 marks; Minimum: 7.5 marks)**
+  * Score five roles at a maximum of 3 marks each:
+    1. Audit Manager/Team Leader
+    2. Customs/Indirect-Tax Specialist
+    3. Forensic/Data Analytics Specialist
+    4. POL Measurement Specialist for Lots 1-2 or Inventory/Logistics Specialist for Lots 3-6
+    5. Independent Engagement Quality Reviewer
+  * For each role:
+    * Meeting the mandatory qualification and minimum experience = 1.5 marks
+    * One additional completed comparable assignment in the last seven years = 0.75 marks
+    * Two or more completed comparable assignments in the last seven years = 1.5 marks
+  * *The comparable assignments must demonstrate the proposed role. Missing a mandatory role or qualification fails eligibility. Maximum 15; category minimum 7.5.* (PDF pages 25, 83).
+
+---
+
+### 7. Budget Signals, Securities, and Payment Milestones
+
+* **Budget Signals:** 
+  * "FY 2026-27" proceeds (PDF page 4, Clause 1; PDF page 17, BDS 1).
+  * Funding: "Gop Budger" (PDF page 79, Item 2).
+  * Specific monetary baseline or reserve price: Not stated in the pages provided.
+  * Pricing type: Fixed lump sum for each lot in PKR, inclusive of applicable taxes and expenses (PDF page 18, BDS 8; PDF page 79, Item 10; PDF page 88, FP 1).
+* **Bid Security:** 
+  * Amount: PKR 500,000 for Lot 5 (PDF page 24; PDF page 79, Item 11).
+  * Acceptable Forms: Pay Order, Banker's Cheque, Call at Deposit / Call Deposit Receipt, Bank Guarantee, Demand Draft (or Bid Securing Declaration where indicated in procurement notice) (PDF page 4, Clause 4; PDF page 19, BDS 11; PDF page 79, Item 11).
+  * Beneficiary: Federal Board of Revenue (PDF page 19, BDS 11; PDF page 79, Item 11).
+  * Validity: At least 28 additional days beyond proposal validity (i.e. 208 days minimum) (PDF page 79, Item 7).
+* **Performance Security:** 
+  * 10.00% of contract value (PDF page 20, BDS Clause Number 16; PDF page 80, Item 18).
+  * Form: Scheduled-bank guarantee / Pay Order / Banker's Cheque / Call at Deposit / Bank Guarantee (PDF page 20, BDS 16; PDF page 80, Item 18).
+  * Submission: Within 14 days of award (PDF page 80, Item 18).
+  * Validity: Valid until 60 days after final acceptance (PDF page 80, Item 18).
+* **Payment Milestones (Form FP 4):**
+  (Source: PDF page 89, FP 4)
+  * Accepted D1 inception report: 10%
+  * Accepted D4 interim report: 20%
+  * Accepted D5 warehouse draft reports: 40%
+  * Accepted D6 final reports and D7 presentation: 30%
+  * Total: 100%
+
+---
+
+### 8. Key Personnel Requirements
+
+(Source: PDF pages 80–81, Section 5.4; PDF page 83, Category 6 & Category 7)
+
+* **Engagement Partner (1 person):**
+  * Minimum Qualification: FCA (PDF page 81, Section 5.4; PDF page 83, Category 6).
+  * Minimum Experience: 15 years post-qualification; led at least three public-sector or forensic engagements; responsible for sign-off (PDF page 81, Section 5.4; PDF page 83, Category 6).
+* **Audit Manager and Team Leader (1 person):**
+  * Minimum Qualification: CA (PDF page 81, Section 5.4).
+  * Minimum Experience: Eight years relevant post-qualification experience; led comparable field audits; full-time for the lot (PDF page 81, Section 5.4).
+* **Customs or Indirect-Tax Specialist (1 person):**
+  * Minimum Qualification: CA, LLB or ACMA (PDF page 81, Section 5.4).
+  * Minimum Experience: Eight years in customs law, duty computation and bonded warehousing (PDF page 81, Section 5.4).
+* **Forensic or Data Analytics Specialist (1 person):**
+  * Minimum Qualification: CA, CFE, CISA or relevant equivalent qualification (PDF page 81, Section 5.4).
+  * Minimum Experience: Five years in forensic testing/data analytics; demonstrated extraction skills (PDF page 81, Section 5.4).
+* **Inventory and Logistics Specialist (for Lot 5) / POL Measurement Specialist (for Lots 1–2) (1 person):**
+  * Minimum Qualification: Engineer or relevant degree (PDF page 81, Section 5.4).
+  * Minimum Experience: Eight years in inventory/warehousing for Lots 3–6 (or eight years in petroleum measurement for Lots 1–2) (PDF page 81, Section 5.4).
+* **Engagement Quality Reviewer (1 person):**
+  * Minimum Qualification: Qualified CA (PDF page 81, Section 5.4).
+  * Minimum Experience: Ten years relevant post-qualification experience, independent of field execution and findings preparation (PDF page 81, Section 5.4).
+* **Field Teams (Quantity: As proposed):**
+  * Minimum Qualification / Experience: Each led by a CA or CA-finalist with three years audit experience; sufficient auditors and measurement support for complete coverage (PDF page 81, Section 5.4).
+
+---
+
+### 9. Methods the RFP Prescribes
+
+* **Professional Standards:**
+  * "The compliance-assurance component shall provide reasonable assurance and be planned and reported under ISAE 3000 (Revised), as adopted and applicable in Pakistan, using the legal and operational criteria in Annex B." (PDF page 85, TOR 5.1).
+  * "Specified stock-verification and reconciliation procedures and factual findings shall be separately identified under ISRS 4400 (Revised); an agreed-upon-procedures report does not express assurance." (PDF page 85, TOR 5.1).
+  * "ISAs apply only to any expressly identified financial-statement audit component; no general financial-statement opinion is required by this TOR." (PDF page 85, TOR 5.1).
+  * "The ICAP Code of Ethics and applicable quality-management requirements apply." (PDF page 85, TOR 5.1).
+  * "Petroleum measurements shall use applicable API MPMS and ASTM/ISO methods, with editions and conversion bases recorded." (PDF page 85, TOR 5.1).
+* **Sampling and Testing Rules:**
+  * "Physical attendance and verification are required at every warehouse at least once, including all tanks for POL lots and all inventory locations and identified bonded stock for other lots. The proposal shall define the count and measurement procedures; transaction sampling shall not replace site coverage." (PDF page 85, TOR 5.2).
+  * "Perform full-population data screening where complete electronic data are available, test all identified high-risk transactions including bond-to-bond transfers, near-expiry clearances and reversals/amendments, and use documented statistical sampling for the residual population. State populations, selection logic, confidence/precision where applicable, materiality, thresholds and treatment of exceptions." (PDF page 85, TOR 5.3).
+  * "Data extracts shall include control totals, transaction counts, date ranges, system identifiers and extraction logs. The Consultant shall test completeness before reliance and retain reproducible scripts and exception parameters where licensing permits." (PDF page 87, TOR 10.3).
+* **Evidence Rules:**
+  * "Findings shall be supported by reliable, traceable documentary or physical evidence, including source, date, custodian and chain of custody." (PDF page 85, TOR 5.5).
+  * "Stock sheets shall be jointly signed. Refusal or inability to sign shall be recorded and witnessed by the Customs representative and audit team." (PDF page 85, TOR 5.2).
+  * "Every site requires a coverage record, including inaccessible locations, refusal of access, unsafe conditions, missing records and approved alternative procedures. No inaccessible site shall be reported as physically verified. Reliance on licensee quantities shall be expressly identified." (PDF page 87, TOR 10.6).
+  * "Working papers shall be maintained in electronic form and indexed to findings." (PDF page 85, TOR 5.4).
+  * "The firm shall retain protected working papers for at least ten years after final acceptance, subject to longer litigation holds. Original FBR/licensee records shall be returned against an inventory." (PDF page 86, TOR 7.4).
+* **Classification of Findings:**
+  * "Distinguish confirmed factual discrepancies, indicative irregularities requiring investigation and control weaknesses." (PDF page 85, TOR 5.5).
+  * "Findings shall identify facts, criteria, cause where supported, effect, principal and contingent amounts, evidence references, response, rejoinder, recommendation and responsible action authority." (PDF page 87, TOR 10.4).
+  * "Quantify principal exposure and separately identify potential surcharge and penalties requiring determination. Reconcile amounts already assessed, paid, stayed or litigated to prevent duplicate reporting." (PDF page 84, TOR 4.1).
+  * "The consolidated report shall separate identified exposure from assessed demands, recoveries, stayed/disputed amounts and potential penalties. A revenue register shall provide unique finding identifiers so that figures reconcile across warehouse, lot and national summaries." (PDF page 87, TOR 10.7).
+* **Site-Visit Rules:**
+  * "Visits shall be without prior notice to the licensee, coordinated confidentially with the supervising Customs officer, and performed in the presence of a Customs representative and available licensee representative." (PDF page 85, TOR 5.2).
+  * "Personnel shall carry FBR-issued identification and comply with site safety and security rules. The firm shall provide competent staff, PPE, appropriate calibrated/intrinsically safe instruments, insurance and a safety plan." (PDF page 87, TOR 9.4).
+  * "No tank entry or hazardous sampling is authorised without competent site approval and required safeguards. Unsafe work shall stop and be reported." (PDF page 87, TOR 9.4; PDF page 85, TOR 5.2).
+* **Escalation and Response Rules:**
+  * "Material irregularity escalation: Immediate exception reports (D3) within 48 hours; urgent initial escalation immediately (PDF page 82, Section 6.1).
+  * "Draft findings shall be communicated to the licensee and the supervising Customs officer for response within seven days before finalisation of the warehouse-wise report; the responses and the Audit Firm’s rejoinder shall form part of the management-response matrix. Non-response shall be recorded with evidence of communication and shall not indefinitely prevent reporting." (PDF page 85, TOR 5.6).
+  * "The audit firm may confidentially escalate reporting of attempted inducement or any other impropriety during the conduct of the audit by Customs staff appointed at the warehouse, under the applicable code of conduct/ integrity framework directly to the Chief Collector concerned." (PDF page 86, TOR 7.1).
+  * "Where the relevant Chief Collector or local supervisory chain is implicated, confidential escalation may be made directly to Member (Customs-Operations) or the independent escalation authority identified in the PDS." (PDF page 86, TOR 7.1).
+  * "Refusal or obstruction by the licensee in granting access shall immediately be reported to concerned Custom authorities for initiations of proceedings against the licensee under the relevant provisions of law/ rules." (PDF page 86, TOR 7.2).
+  * "Data security breach: Notify FBR immediately of suspected unauthorised access or loss and provide a written incident report within 24 hours." (PDF page 87, TOR 9.3).
+
+---
+
+### 10. Risks, Operational Dependencies, and Clarifications
+
+#### Already Answered by the RFP:
+1. *Who handles licensee refusal of access during fieldwork?* Answered: FBR directs licensees under the Customs Act, 1969; refusal or obstruction must be immediately reported to concerned Customs authorities for initiation of proceedings under relevant law/rules (PDF page 86, TOR 7.2).
+2. *Can the consultant issue show-cause notices or seize inventory if shortages are found?* Answered: No; the consultant shall not impose recovery, seize goods, stop clearances, or invoke guarantees. Legal recoverability, personal culpability, and enforcement remain determinations of competent authorities (PDF page 85, TOR 5.5; PDF page 87, TOR 10.4).
+3. *What is the timeline for PRAL / PSW to supply data extracts?* Answered: Within three working days of requisition or within the time period extended by FBR (PDF page 85, TOR 5.4).
+4. *How long does the consultant have to address FBR's comments on deliverables?* Answered: FBR provides consolidated comments within 14 days, and the consultant must address them within 7 days (PDF page 85, TOR 6).
+5. *What happens if the licensee does not respond to draft findings within 7 days?* Answered: Non-response is recorded with evidence of communication and shall not indefinitely prevent reporting (PDF page 85, TOR 5.6).
+
+#### Risks, Operational Dependencies, or Unclear Points to Ask the Client:
+1. **Annex A Warehouse List:** TOR 3.1 and Section 6 state that "The final warehouse-wise list and workload particulars in Annex A form the baseline scope" and "Exact sites and workload particulars shall be identified in Annex A before issue" (PDF page 82, Section 6; PDF page 83, TOR 3.1). However, Annex A is not provided in the RFP text. Will FBR issue Annex A listing the exact names, locations, and operational statuses of the 72 private bonded warehouses for Lot 5 prior to bid submission?
+2. **Missing Annex B and Annex C:** TOR 5.1 references "legal and operational criteria in Annex B" and TOR 6 references acceptance recorded in writing "against Annex C" (PDF page 85, TOR 5.1, TOR 6). These annexures are missing from the provided RFP text. Could FBR provide Annex B and Annex C?
+3. **Blank Key Expert Time-Input in BDS Clause 7:** BDS Clause Number 7 (ITB 10.2) states: "The Consultant’s Proposal must include the minimum Key Experts’ time-input of __________person-months" and notes adjustments for missing time-inputs, whereas Section 3 PDS Item 9 states "Bidder-determined inputs; no automatic comparison adjustment for an undisclosed person-month minimum" (PDF page 18, BDS 7; PDF page 79, Item 9). Could FBR confirm that person-months are entirely bidder-determined and no formulaic price penalty will apply during evaluation?
+4. **Physical Bid Security Submission Office/Room:** BDS Clause Number 13 specifies physical submission of bid security to "FBR HQ G-5/1, Islamabad Capital Territory" without naming an officer or room, whereas PDS Items 1, 11, and 12 specify "Secretary (Administration), Customs Wing... Room 506, Fifth Floor, FBR House" (PDF page 19, BDS 13; PDF page 79, Items 1, 11, 12). Please confirm the designated office/room and focal recipient for physical security delivery.
+
+---
+
+### 11. Inconsistencies Inside the RFP
+
+1. **RFP Reference Number:**
+   * *Procurement Notice & BDS Clause 1:* Identifies reference as `"P173328"` (PDF page 4, Clause 1; PDF page 17, BDS 1).
+   * *Form FP 1 & GCC Clause 1.19:* Identifies reference as `"RFP 4(4)-S(Admn)/2026"` (PDF page 88, Form FP 1; PDF page 90, GCC 1.19).
+   * *Prevalence:* The RFP text does not state which reference number prevails.
+2. **Contact Office, Address, and Person:**
+   * *Procurement Notice:* "Federal Board of Revenue (Revenue Division/Federal Board of Revenue (FBR)), Secretary, FBR HQ G-5/1, Islamabad Capital Territory, +92-333-546-3868, farrukhamirsial@gmail.com" (PDF page 5).
+   * *Proposal Data Sheet (PDS Item 1):* "Secretary (Administration), Customs Wing, Federal Board of Revenue; Room 506, Fifth Floor, FBR House, Constitution Avenue, G-5, Islamabad; 051-9203679; secretary.admin@fbr.gov.pk" (PDF page 79, Item 1).
+   * *Prevalence:* Proposal Data Sheet (PDF page 79) states: "For a conflict on an assignment-specific matter, this PDS prevails, subject to mandatory law."
+3. **Minimum Key Expert Time-Input Requirement:**
+   * *BDS Clause Number 7 (ITB 10.2):* "The Consultant’s Proposal must include the minimum Key Experts’ time-input of __________person-months" (left blank), and prescribes an adjustment formula adding missing time-input multiplied by highest remuneration rate (PDF page 18).
+   * *PDS Item 9 (ITB 10):* "Bidder-determined inputs; no automatic comparison adjustment for an undisclosed person-month minimum. Full-time Audit Manager per awarded lot." (PDF page 79, Item 9).
+   * *Prevalence:* Proposal Data Sheet (PDF page 79) states: "For a conflict on an assignment-specific matter, this PDS prevails, subject to mandatory law."
+4. **Delivery Schedule / Duration for Lot 5:**
+   * *Required Services Table (Position Positions Without Lots):* States Schedule as `"180"` (PDF page 24).
+   * *Section 6 & TOR 8.1 & PDS Item 20:* State main assignment duration as `"90 days from the notified commencement date"` (PDF page 80, Item 20; PDF page 82, Section 6; PDF page 86, TOR 8.1).
+   * *Prevalence:* The RFP text does not state which part prevails, though PDS Item 20 specifically references TOR 6 and sets a 90-day main assignment, whereas 180 days is the proposal validity period (PDF page 18, BDS 5; PDF page 79, Item 7).
+5. **Bid Security Instruments Allowed:**
+   * *Procurement Notice (Clause 4):* Lists "Pay Order, Banker's Cheque, Call at Deposit, Bank Guarantee, Demand Draft or Bid Securing Declaration on the prescribed format described." (PDF page 4).
+   * *BDS Clause Number 11:* Lists "Pay Order, Banker's Cheque, Call at Deposit, Bank Guarantee, Demand Draft" (omits Bid Securing Declaration) (PDF page 19).
+   * *PDS Item 11:* Lists "Rs. 500,000 Per Lot, in shape of 'Pay Order/ Demand Draft/ Call Deposit Receipt' or 'Bank Guarantee'." (omits Banker's Cheque and Bid Securing Declaration) (PDF page 79).
+   * *Prevalence:* Proposal Data Sheet (PDF page 79) states: "For a conflict on an assignment-specific matter, this PDS prevails, subject to mandatory law."
+6. **Required Documents Along with Bid:**
+   * *BDS Clause Number 6 (ITB 9.1):* "List of documents required along with the bid: No" (PDF page 18).
+   * *Eligibility Criteria & PDS Item 8:* Mandate comprehensive technical forms TP-1 to TP-11, eligibility evidence, signed CVs, partner list, and bid security (PDF pages 21–22; PDF page 79, Item 8; PDF page 81).
+   * *Prevalence:* BDS Clause Number 10 refers to "section Required Services and ToR", and PDS Item 8 prevails over general ITB provisions per Section 3 PDS preamble (PDF page 79).
+7. **Technical Category Minimum Thresholds:**
+   * *BDS Evaluation Criteria Table:* Lists passing marks as 70, with individual category maximum marks, but does not state category-specific minimum thresholds (PDF page 23).
+   * *Section 3 PDS Item 15 & Section 5.2 Table:* Explicitly mandates "70/100 overall AND at least 50 percent in each of the seven categories", specifying individual minimums: Category 1 (5/10), Category 2 (5/10), Category 3 (10/20), Category 4 (5/10), Category 5 (10/20), Category 6 (7.5/15), Category 7 (7.5/15) (PDF page 79, Item 15; PDF page 82, Section 5.2).
+   * *Prevalence:* Proposal Data Sheet (PDF page 79) states: "For a conflict on an assignment-specific matter, this PDS prevails, subject to mandatory law."
+
+DRAFT:
+# Technical Proposal: Financial Audit & Assurance Services
+
+**Bid Focus:** Lot 5 - Private bonded warehouses Sindh and Balochistan
+
+---
+
+## 1. Executive Summary
+
+The Federal Board of Revenue (Revenue Division/Federal Board of Revenue (FBR)) requires financial audit and assurance services for Lot 5, comprising an indicative site coverage of 72 private bonded warehouses located across Sindh and Balochistan, covering the historical audit period from 1 July 2023 to 30 June 2026 under RFP reference P173328 / RFP 4(4)-S(Admn)/2026. 
+
+We propose an execution framework operating across five defined stages to conduct comprehensive inventory reconciliations, revenue verifications, internal control evaluations, and physical stock counts. 
+
+Our methodology provides three structural differentiators:
+1. Dual-standard assurance structuring that conducts compliance evaluations under ISAE 3000 (Revised) while executing specified stock verification, physical counts, and quantitative reconciliations under ISRS 4400 (Revised) to ensure evidentiary separation.
+2. Comprehensive multi-tier quantitative movement bridging that reconciles current physical counts through subsequent transactions back to 30 June 2026, and through the complete three-year historical period to 1 July 2023 at warehouse, product, and Goods Declaration levels.
+3. Universal 100 percent physical site coverage across all 72 warehouses without sampling substitution, combined with full-population electronic screening of high-risk transactions.
+
+Our delivery commitment spans the mandatory 90-day execution period, followed by twelve months of post-acceptance support, delivering seven core deliverables: inception report (D1), progress reports (D2), immediate exception reports (D3), interim report (D4), warehouse draft reports (D5), final warehouse and consolidated reports (D6), and presentation (D7).
+
+---
+
+## 2. Understanding of Client Requirements
+
+Our analysis identifies five operational and technical themes underpinning the requirements of the Federal Board of Revenue (FBR) for Lot 5:
+
+1. **Audit Universe and Historical Baseline:** The assignment covers an indicative site coverage of 72 private bonded warehouses across Sindh and Balochistan for the audit period 1 July 2023 to 30 June 2026 (PDF page 82, Section 6; PDF page 83, TOR 3.4). Field procedures require auditing opening balances as of 1 July 2023, verifying physical inventory during fieldwork, bridging subsequent movements back to 30 June 2026, and incorporating operational and de-licensed or closed facilities within the audit universe (PDF page 83, TOR 3.3, TOR 3.4).
+
+2. **Legal and Regulatory Compliance Framework:** Audit testing must evaluate adherence to the Customs Act, 1969 (in particular Chapter XI), Customs Rules, 2001, applicable SROs, Public Notices, Standing Orders, Customs General Orders, individual licensing conditions, and warehousing-period and extension requirements (PDF page 84, TOR 4.7).
+
+3. **Revenue Assurance and Exposure Quantification:** The scope mandates full verification of customs duty, regulatory duty, additional customs duty, sales tax, federal excise duty, income tax, petroleum levy, cess and other levies on relevant transactions (PDF page 84, TOR 4.1). Testing requires establishing principal revenue exposures, separately calculating surcharges and penalties, and reconciling amounts already assessed, paid, stayed, or litigated (PDF page 84, TOR 4.1).
+
+4. **Multi-Source Inventory Reconciliation:** Inventory positions require reconciliation across WeBOC bond registers, warehouse records, into-bond/ex-bond/transfer/export GDs, gate passes, delivery orders, weighment records and ERP/accounting records (PDF page 84, TOR 4.2). The examination covers imports, storage, bond-to-bond transfers, ex-bond clearances, exports, re-exports, transhipments, sales in bond, destruction/disposal and related transactions and records (PDF page 84, TOR 4.4).
+
+5. **Operational Integrity and Access Governance:** Field execution mandates unannounced physical site attendance coordinated confidentially with supervising Customs officers (PDF page 85, TOR 5.2). It enforces strict chain-of-custody protocols for working papers and evidence (PDF page 85, TOR 5.5), and requires prompt escalation for access denial under the Customs Act, 1969 (PDF page 86, TOR 7.2).
+
+---
+
+## 3. Firm Credentials & Relevant Experience
+
+For each evaluation category specified in the RFP, the required credential and the evidence to be attached are structured as follows:
+
+* **Category 1: Continuous Professional Practice (10 to 15+ years):** Scores continuous firm practice from 10 years (5 marks) to 15 or more years (10 marks) (PDF pages 23, 82).
+  * Evidence: [MANUAL INPUT REQUIRED: Form TP-2 along with firm registration certificate issued by ICAP, partnership deed, and documentary proof of continuous practice exceeding 15 years will be attached].
+
+* **Category 2: Specific Experience with Government, Public-Sector, and Regulatory Clients (1 to 6+ engagements):** Scores completed relevant engagements within the last seven years from one (5 marks) to six or more (10 marks) (PDF pages 23, 82).
+  * Evidence: [MANUAL INPUT REQUIRED: Form TP-3 accompanied by completion certificates or client acceptance letters for at least six distinct public-sector or regulatory audit engagements completed within the past seven years will be attached].
+
+* **Category 3: Specific Experience in Customs Inventory, Stock Verification, and Relevant Sectors (1 to 8+ engagements):** Scores completed assignments in customs/excise compliance, bonded warehousing, ports/terminals, or inventory reconciliation within seven years from one (5 marks) to eight or more (20 marks) (PDF pages 23–24, 82).
+  * Evidence: [MANUAL INPUT REQUIRED: Form TP-3 accompanied by completion certificates for at least eight completed customs, bonded warehouse, or inventory reconciliation engagements completed within the past seven years will be attached].
+
+* **Category 4: Experience with Multilateral and Corporate Clients (1 to 6+ engagements):** Scores distinct completed assurance, forensic, or inventory engagements for UN agencies, MDB projects, or corporate clients from one (5 marks) to six or more (10 marks) (PDF pages 24, 83).
+  * Evidence: [MANUAL INPUT REQUIRED: Form TP-3 accompanied by client completion letters for at least six corporate or multilateral engagements completed within the past seven years will be attached].
+
+---
+
+## 4. Proposed Approach & Methodology
+
+### a) Risk Context: Why Before How
+Bonded warehousing regimes defer the collection of customs duties and domestic indirect taxes until ex-bond clearance, creating fiscal risks surrounding unrecorded removals, unauthorised substitutions, and improper revenue calculations. Where internal controls over physical custody and electronic accounting diverge, unrecorded movements can result in substantial unassessed liabilities. 
+
+Establishing an audit framework that integrates physical verification, forensic electronic screening, and multi-layered document reconciliation provides the Federal Board of Revenue with verified evidence of compliance, quantifiable principal exposures, and substantiated bases for administrative determination.
+
+### b) Consistent Five-Stage Delivery Model
+The assignment is organised into five sequential stages aligned with the RFP deliverable milestones (PDF page 80, Item 20; PDF page 82, Section 6; PDF page 86, TOR 8.1):
+
+```
++----------------------------------------------------------------------------------------------------+
+| STAGE 1: Days 1-10                                                                                 |
+| Inception, Baseline Establishment, Cut-Off Protocol, and Mobilisation                              |
+| Deliverable: D1 Inception Report (Due Day 10)                                                      |
++----------------------------------------------------------------------------------------------------+
+                                                  │
+                                                  ▼
++----------------------------------------------------------------------------------------------------+
+| STAGE 2: Days 11-45                                                                                |
+| Site Deployment, Unannounced Physical Verification, and Mid-Term Stock Bridges                     |
+| Deliverables: D2 Progress Reports (Fortnightly), D3 Exception Reports (within 48 hours),            |
+|               D4 Interim Report (>=50% Warehouses, Due Day 45)                                     |
++----------------------------------------------------------------------------------------------------+
+                                                  │
+                                                  ▼
++----------------------------------------------------------------------------------------------------+
+| STAGE 3: Days 46-75                                                                                |
+| Residual Fieldwork, Transaction Testing, Revenue Quantification, and Draft Audits                  |
+| Deliverables: D2 Progress Reports (Fortnightly), D3 Exception Reports (within 48 hours),            |
+|               D5 Warehouse Draft Reports (Due Day 75)                                              |
++----------------------------------------------------------------------------------------------------+
+                                                  │
+                                                  ▼
++----------------------------------------------------------------------------------------------------+
+| STAGE 4: Days 76-90                                                                                |
+| Management Response Matrix, Reconciled Revenue Register, and Lot Consolidation                     |
+| Deliverables: D6 Final Warehouse and Consolidated Reports (Due Day 90),                            |
+|               D7 Executive Presentation (Within 7 Days After D6)                                   |
++----------------------------------------------------------------------------------------------------+
+                                                  │
+                                                  ▼
++----------------------------------------------------------------------------------------------------+
+| STAGE 5: Months 1-12 Post-Acceptance                                                                |
+| Post-Acceptance Adjudication Support and Witness Assistance                                        |
+| Scope: Evidentiary extracts, factual clarification, witness assistance (12 months)                 |
++----------------------------------------------------------------------------------------------------+
+```
+
+### c) Methodology Sub-Criteria
+
+#### Component (a): Assignment Understanding, Legal Criteria, and Risk Assessment
+Procedures under this component establish the statutory baseline for each site using the Customs Act, 1969 (in particular Chapter XI), Customs Rules, 2001, applicable SROs, Public Notices, Standing Orders, Customs General Orders, licence conditions, and warehousing-period and extension requirements (PDF page 84, TOR 4.7). 
+
+Field teams verify initial licensing files, statutory limits, and approved storage parameters against current operational profiles. Compliance assurance is structured under ISAE 3000 (Revised) (PDF page 85, TOR 5.1).
+
+Data requisitions submitted to PRAL and PSW are reconciled within three working days of receipt against extraction logs and control totals (PDF page 85, TOR 5.4; PDF page 87, TOR 10.3). 
+
+Outputs include site-specific compliance checklists, confirmed baseline universes, and regulatory matrix logs retained in the Stage 1 audit file.
+
+```
+Legal & Baseline Ingestion (Customs Act 1969 / SROs)
+        │
+        ▼
+PRAL / PSW Electronic Extraction (Completeness Reconciliation: Control Totals & Logs)
+        │
+        ▼
+Site Baseline File Established (Licence Terms, Extensions & Risk Log)
+```
+
+#### Component (b): Historical Stock Reconciliation, Revenue Testing, Sampling, and Data Analytics
+Procedures entail reconciling physical inventory with WeBOC bond registers, warehouse records, into-bond/ex-bond/transfer/export GDs, gate passes, delivery orders, weighment records and ERP/accounting records (PDF page 84, TOR 4.2). 
+
+Electronic data completeness is tested using transaction counts and control totals (PDF page 87, TOR 10.3) verified through [PROPOSED: automated script verification comparing WeBOC export hash sums; team to confirm]. 
+
+Full-population data screening is conducted on high-risk transactions: bond-to-bond transfers, near-expiry clearances, and reversals/amendments (PDF page 85, TOR 5.3). For residual populations, sampling follows [PROPOSED: stratified random sampling using a 95% confidence level and 5% tolerable error; team to confirm]. 
+
+Revenue calculations test customs duty, regulatory duty, additional customs duty, sales tax, federal excise duty, income tax, petroleum levy, cess and other levies on relevant transactions, separating principal exposure from potential surcharge and penalties (PDF page 84, TOR 4.1).
+
+```
+Electronic Transaction Universe
+        │
+        ├─► High-Risk Transactions (100% Extraction: Transfers, Near-Expiry, Reversals)
+        └─► Residual Transaction Population (Stratified Sampling)
+                    │
+                    ▼
+Reconciliation Across Seven Source Registers (WeBOC, GDs, Gate Passes, ERP, Weighment)
+                    │
+                    ▼
+Revenue Recalculation Engine (Principal vs Penalties/Surcharges per Applicable Date)
+```
+
+#### Component (c): Physical Verification and Non-POL Inventory Procedures
+Physical attendance and verification are executed at every warehouse across the 72 sites in Sindh and Balochistan without exception; transaction sampling does not replace site coverage (PDF page 85, TOR 5.2). 
+
+Counts use consistent measurement units and [PROPOSED: calibrated laser distance meters and optical barcode scanners; team to confirm]. Count sheets are jointly executed by the audit team, supervising Customs officer, and licensee representative; refusal to sign is formally recorded and witnessed (PDF page 85, TOR 5.2). 
+
+Subsequent movements are bridged to 30 June 2026, and through the 3-year audit period to 1 July 2023 at warehouse, product, and GD levels (PDF page 84, TOR 4.2). Factual findings are reported under ISRS 4400 (Revised) (PDF page 85, TOR 5.1).
+
+```
+Unannounced Site Arrival (Coordinated with Customs)
+        │
+        ▼
+100% Physical Count of Identified Bonded Stock
+        │
+        ▼
+Joint Execution of Count Sheets (Audit Team, Customs, Licensee)
+        │
+        ▼
+Multi-Tier Movement Bridging (Count Date ──► 30 June 2026 ──► 1 July 2023)
+```
+
+#### Component (d): Deployment, Geographic Coverage, 90-Day Delivery, and Access Dependencies
+Fieldwork covers 72 sites across Sindh and Balochistan within the 90-day assignment timeframe through [PROPOSED: four dedicated mobile audit teams deployed simultaneously across regional clusters; team to confirm]. 
+
+Visits are unannounced to licensees and coordinated confidentially with supervising Customs officers (PDF page 85, TOR 5.2). If a licensee refuses or obstructs access, the team halts, documents the obstruction, and reports immediately to concerned Customs authorities for initiation of proceedings under relevant law/rules (PDF page 86, TOR 7.2). 
+
+Every site receives a coverage record detailing accessible locations, access refusals, unsafe conditions, missing records, and approved alternative procedures; no inaccessible site is reported as physically verified (PDF page 87, TOR 10.6).
+
+```
+Deployment Across 72 Sites (Regional Clusters in Sindh & Balochistan)
+        │
+        ├─► Access Granted ──► Complete Physical Verification & Evidence Log
+        └─► Access Obstructed ──► Immediate TOR 7.2 Escalation to Customs Authorities
+```
+
+#### Component (e): Evidence Integrity, Independence, Safety, Data Security, and Independent Quality Review
+Findings must identify facts, criteria, cause where supported, effect, principal and contingent amounts, evidence references, response, rejoinder, recommendation and responsible action authority, categorised as confirmed factual discrepancies, indicative irregularities requiring investigation, or control weaknesses (PDF page 85, TOR 5.5; PDF page 87, TOR 10.4). 
+
+Field personnel comply with site safety and security rules, carry FBR-issued identification, and use required PPE; unsafe work stops immediately and is reported, and no tank entry or hazardous sampling is conducted without competent site approval and safeguards (PDF page 87, TOR 9.4).
+
+Working papers are electronically indexed, secured via [PROPOSED: AES-256 encrypted storage media; team to confirm], and retained for ten years (PDF page 85, TOR 5.4; PDF page 86, TOR 7.4). Suspected data security breaches trigger immediate FBR notification and a written incident report within 24 hours (PDF page 87, TOR 9.3). 
+
+Attempted staff inducement is escalated confidentially to the Chief Collector or Member (Customs-Operations) (PDF page 86, TOR 7.1). An independent Engagement Quality Reviewer performs reviews prior to report issuance (PDF page 81, Section 5.4).
+
+```
+Field Finding Generated
+        │
+        ▼
+Tripartite Classification (Confirmed Discrepancy / Indicative Irregularity / Control Weakness)
+        │
+        ▼
+Independent Engagement Quality Review (FCA Reviewer Independent of Field Operations)
+        │
+        ▼
+Secure Working Paper Indexing (10-Year Statutory Retention Archive)
+```
+
+### d) Risk-to-Control-to-Evidence Matrix
+
+| Engagement Risk | Audit Procedure | Evidence Retained | RFP Clause |
+| :--- | :--- | :--- | :--- |
+| Unrecorded removal or substitution of bonded inventory prior to ex-bond clearance | Conduct unannounced physical counts at all 72 sites; bridge stock movements back to 30 June 2026 and 1 July 2023 across WeBOC, GDs, and gate passes. | Jointly signed count sheets, photographic logs, gate passes, delivery orders, and quantitative GD bridge schedules. | TOR 3.4, TOR 4.2, TOR 5.2 |
+| Incorrect duty or tax determination upon ex-bond clearance | Recalculate customs duty, regulatory duty, additional customs duty, sales tax, federal excise duty, income tax, petroleum levy, cess and other levies using rates applicable on transaction dates. | Statutory rate comparison sheets, ex-bond GD extracts, valuation assessments, and tax difference schedules. | TOR 4.1 |
+| Unauthorised bond-to-bond transfers or missing collateral instruments | Reconcile 100% of bond-to-bond transfer declarations and evaluate the validity, adequacy, and enforcement status of securing bank guarantees, insurance guarantees, and post-dated cheques. | Bank guarantee register, verified WeBOC transfer GDs, financial institution confirmations, and security reconciliation logs. | TOR 4.4 |
+| Licensee obstruction or denial of warehouse entry | Immediately document obstruction, witness through supervising Customs officer, report immediately to concerned Customs authorities, and log on site coverage record. | Written access refusal report, communication proofs, Customs officer witness memorandum, and formal site coverage sheet. | TOR 5.2, TOR 7.2, TOR 10.6 |
+| Electronic data tampering, incompleteness, or extraction omission | Execute completeness tests reconciling extraction control totals, transaction counts, date ranges, and system identifiers against PRAL/PSW transmission logs. | Data extraction reconciliation logs, control total sign-offs, data verification scripts, and PRAL transmission slips. | TOR 5.4, TOR 10.3 |
+
+---
+
+## 5. Scope of Work & Deliverables
+
+### In-Scope (Lot 5 Only):
+* Execution across an indicative site coverage of 72 private bonded warehouses in Sindh and Balochistan (PDF page 24; PDF page 82, Section 6).
+* Historical audit period covering 1 July 2023 to 30 June 2026, including opening balance procedures at 1 July 2023 (PDF page 83, TOR 3.4).
+* Bridging procedures reconciling physical counts to closing balances at 30 June 2026 and opening balances at 1 July 2023 (PDF pages 83–84, TOR 3.4).
+* Closed and de-licensed sites whose operations fall within the historical audit universe (PDF page 83, TOR 3.3).
+* Full revenue verification of customs duty, regulatory duty, additional customs duty, sales tax, federal excise duty, income tax, petroleum levy, cess and other levies on relevant transactions (PDF page 84, TOR 4.1).
+* Inventory reconciliation across WeBOC bond registers, warehouse records, into-bond/ex-bond/transfer/export GDs, gate passes, delivery orders, weighment records and ERP/accounting records (PDF page 84, TOR 4.2).
+* Detection of irregularities including unauthorised removal, substitution, pilferage, mis-declaration, expired warehousing period, and unauthorised processing (PDF page 84, TOR 4.3).
+* Transaction testing across imports, storage, bond-to-bond transfers, ex-bond clearances, exports, re-exports, transhipments, sales in bond, destruction/disposal and related transactions and records (PDF page 84, TOR 4.4).
+* Assessment of internal controls, CCTV, gate systems, WeBOC access, and supervisory arrangements (PDF page 84, TOR 4.5).
+* Compliance review against Chapter XI of Customs Act, 1969, Customs Rules, 2001, and regulatory orders (PDF page 84, TOR 4.7).
+* Reporting, recommendations, AEO transition roadmap, and 12-month post-acceptance witness assistance (PDF pages 84–85, TOR 4.8–4.11).
+
+### Out-of-Scope (Lot 5):
+* Specific petroleum measurement procedures and API/ASTM standards under TOR 4.6 (restricted to Lots 1 and 2) (PDF page 84, TOR 4.6).
+* General financial statement audit opinion under ISAs (PDF page 85, TOR 5.1).
+* Statutory enforcement actions, including seizures, clearance suspensions, demand notices, guarantee encashment, or determining personal liability (PDF page 85, TOR 5.5; PDF page 87, TOR 10.4).
+* Write-access to production systems (PDF page 87, TOR 10.3).
+* Unauthorised tank entry or hazardous sampling without site approvals and safeguards (PDF page 87, TOR 9.4).
+* Fresh fieldwork, new audit periods, or unrelated investigations after final acceptance (PDF page 82, Section 6; PDF page 85, TOR 4.11).
+
+### Deliverables Schedule
+
+| ID | Deliverable | Stage | Due Date | Minimum Contents |
+| :--- | :--- | :--- | :--- | :--- |
+| **D1** | Inception report | Stage 1 | Day 10 from commencement | Confirmed baseline, cut-off protocol, risk and audit plan, sampling, templates, data requests, teams and safety plan. |
+| **D2** | Progress reports | Stage 2 (recurring) | Every 14 days | Site coverage, work completed, emerging findings, inputs, access constraints and corrective schedule. |
+| **D3** | Immediate exception reports | Stage 2 (recurring) | Within 48 hours; urgent initial escalation immediately | Material irregularity, evidence, estimated exposure and recommended action by competent authorities. |
+| **D4** | Interim report | Stage 2 | Day 45 from commencement | Findings for at least 50 percent of lot warehouses and agreed risk/workload coverage. |
+| **D5** | Warehouse draft reports | Stage 3 | Day 75 from commencement | Reconciliation, findings, evidence, revenue exposure, control ratings and proposed actions; responses solicited. |
+| **D6** | Final warehouse reports and consolidated report | Stage 4 | Day 90 from commencement | Final findings, response/rejoinder matrix, revenue register, risk ranking, recommendations, AEO roadmap, evidence and working-paper index. Accompanied by warehouse-wise final reports. |
+| **D7** | Presentation | Stage 4 | Within seven days after D6 | Presentation to Member (Customs-Operations), Chairman FBR or designated officers. |
+
+Deliverables are submitted in three hard copies, editable Word/Excel formats, and signed PDF files through the approved channel (PDF page 85, TOR 6). FBR provides consolidated comments within 14 days; the audit firm addresses them within seven days (PDF page 85, TOR 6).
+
+---
+
+## 6. Engagement Partner & Audit Team Competence
+
+The audit team is structured to fulfil every qualification and experience threshold mandated by Section 5.4 and Categories 6 and 7 of the RFP:
+
+| Role | RFP Minimum Qualification & Experience Thresholds | Proposed Person & Qualifications |
+| :--- | :--- | :--- |
+| **Engagement Partner (1 person)** | FCA; at least 15 years post-qualification experience; led at least three public-sector or forensic engagements; responsible for overall sign-off (PDF page 81, Section 5.4; PDF page 83, Category 6). | [MANUAL INPUT REQUIRED: Name, FCA membership certificate, CV detailing 15+ years experience and public-sector/forensic leadership] |
+| **Audit Manager and Team Leader (1 person)** | Qualified CA; at least eight years relevant post-qualification experience; led comparable field audits; committed full-time for the lot (PDF page 81, Section 5.4; PDF page 83, Category 7). | [MANUAL INPUT REQUIRED: Name, CA certificate, CV demonstrating 8+ years post-qualification and comparable audit leadership] |
+| **Customs or Indirect-Tax Specialist (1 person)** | CA, LLB or ACMA; at least eight years experience in customs law, duty computation, and bonded warehousing (PDF page 81, Section 5.4; PDF page 83, Category 7). | [MANUAL INPUT REQUIRED: Name, professional certificate, CV demonstrating 8+ years customs and bonded warehouse tax experience] |
+| **Forensic or Data Analytics Specialist (1 person)** | CA, CFE, CISA or relevant equivalent qualification; at least five years experience in forensic testing/data analytics; demonstrated extraction skills (PDF page 81, Section 5.4; PDF page 83, Category 7). | [MANUAL INPUT REQUIRED: Name, CISA/CFE/CA certificate, CV demonstrating 5+ years forensic analytics and data extraction experience] |
+| **Inventory and Logistics Specialist (Lot 5) (1 person)** | Engineer or relevant degree; at least eight years experience in inventory and warehousing operations (PDF page 81, Section 5.4; PDF page 83, Category 7). | [MANUAL INPUT REQUIRED: Name, engineering/relevant degree certificate, CV evidencing 8+ years warehousing/inventory experience] |
+| **Engagement Quality Reviewer (1 person)** | Qualified CA; at least ten years relevant post-qualification experience; completely independent of field execution and findings preparation (PDF page 81, Section 5.4; PDF page 83, Category 7). | [MANUAL INPUT REQUIRED: Name, CA certificate, CV evidencing 10+ years post-qualification experience and quality review role] |
+| **Field Teams (Quantity: As proposed)** | Each team led by a CA or CA-finalist with at least three years audit experience; sufficient auditors for complete coverage of 72 sites (PDF page 81, Section 5.4). | [MANUAL INPUT REQUIRED: Schedules of team leaders and field auditors, CA-finalist/CA proofs, and CVs demonstrating 3+ years experience] |
+
+The firm formally commits that the Audit Manager will be dedicated full-time to Lot 5, and the Engagement Quality Reviewer will maintain absolute operational independence from field audit execution and findings drafting.
+
+---
+
+## 7. Timeline & Governance
+
+The assignment follows the fixed schedule prescribed in the RFP, spanning 90 calendar days from the notified commencement date, followed by a 12-month post-acceptance support period (PDF page 80, Item 20; PDF page 82, Section 6; PDF page 86, TOR 8.1):
+
+| Assignment Stage | RFP Timeframe & Fixed Durations | Key Deliverables & Governance Sign-Offs |
+| :--- | :--- | :--- |
+| **Stage 1: Mobilisation & Inception** | Days 1 to 10 from commencement notice | Mobilisation across Sindh and Balochistan; submission of Deliverable D1 (Inception Report) at Day 10. **Governance Checkpoint 1:** Formal review and written acceptance of D1 by FBR. |
+| **Stage 2: Field Verification & Interim Reporting** | Days 11 to 45 from commencement notice | Field verification across 72 sites; recurring D2 Progress Reports (every 14 days); recurring D3 Exception Reports (within 48 hours of detection); submission of D4 Interim Report at Day 45 (covering >= 50% warehouses). **Governance Checkpoint 2:** Mid-term review and written acceptance of D4. |
+| **Stage 3: Residual Execution & Draft Audit Reports** | Days 46 to 75 from commencement notice | Residual transaction testing; recurring D2 Progress Reports; recurring D3 Exception Reports; issuance of D5 (Warehouse Draft Reports) at Day 75 for licensee/Customs 7-day response window. **Governance Checkpoint 3:** Engagement Quality Reviewer audit sign-off before issuance of D5. |
+| **Stage 4: Consolidation & Final Delivery** | Days 76 to 90 from commencement notice | Review of licensee responses and preparation of rejoinder matrix; submission of D6 (Final Warehouse and Consolidated Reports) at Day 90; delivery of D7 (Executive Presentation) within seven days after D6. **Governance Checkpoint 4:** Final acceptance sign-off by FBR against deliverable requirements. |
+| **Stage 5: Post-Acceptance Witness Support** | Months 1 to 12 following final acceptance | Provision of authenticated evidence extracts, factual clarifications, and witness assistance in adjudication, appellate, or criminal proceedings. |
+
+Detailed operational logistics will be finalised internally [MANUAL INPUT REQUIRED: team to plan detailed weekly schedule].
+
+---
+
+## 8. Commercial Proposal
+
+The commercial proposal for Lot 5 is submitted as a separate financial envelope on EPADS v2.0 in accordance with BDS Clause Number 15 and Form FP 1 (PDF page 20; PDF page 88). 
+
+* **Pricing Structure:** The contract price is structured as a fixed lump-sum amount in PKR, inclusive of all applicable taxes, out-of-pocket expenses, travel, lodging, logistics, field equipment, and twelve months of post-acceptance support (PDF page 18, BDS 8; PDF page 79, Item 10; PDF page 88, Form FP 1).
+* **Financial Proposal Amount:** [MANUAL INPUT REQUIRED: lump-sum fee in PKR - financial envelope only].
+* **Payment Milestones:** Invoices will be submitted against the milestones defined in Form FP 4 (PDF page 89):
+
+| Milestone ID | Deliverable Trigger | Milestone Percentage |
+| :--- | :--- | :--- |
+| **Milestone 1** | Acceptance of Inception Report (D1) | 10% |
+| **Milestone 2** | Acceptance of Interim Report (D4) | 20% |
+| **Milestone 3** | Acceptance of Warehouse Draft Reports (D5) | 40% |
+| **Milestone 4** | Acceptance of Final Reports (D6) and Presentation (D7) | 30% |
+| **Total** | | **100%** |
+
+* **Securities:** Monetary bid security of PKR 500,000 for Lot 5 will be provided (scan uploaded on EPADS v2.0 and original physical instrument delivered to FBR House by the submission closing time) (PDF page 19, BDS 11, 13; PDF page 79, Item 11). Performance security equal to 10.00% of the contract value will be provided within 14 days of contract award (PDF page 20, BDS 16; PDF page 80, Item 18).
+
+---
+
+## 9. INTERNAL NOTES
+*(Remove this section prior to proposal submission)*
+
+### A. Assumptions and Scope Questions
+1. **Annex A Warehouse Baseline Scope:** TOR 3.1 and Section 6 explicitly state that "The final warehouse-wise list and workload particulars in Annex A form the baseline scope" and "Exact sites and workload particulars shall be identified in Annex A before issue" (PDF page 82, Section 6; PDF page 83, TOR 3.1). However, Annex A was omitted from the issued tender dossier. 
+   * *Question for Pre-Bid / Clarification:* Will FBR issue Annex A identifying the 72 private bonded warehouses for Lot 5 (names, locations across Sindh and Balochistan, and operating statuses) prior to closing?
+2. **Missing Annex B and Annex C:** TOR 5.1 references compliance criteria in Annex B and TOR 6 specifies deliverable acceptance against Annex C (PDF page 85, TOR 5.1, TOR 6). Neither annex is present in the document.
+   * *Question for Pre-Bid / Clarification:* Could FBR provide Annex B (operational and legal criteria) and Annex C (deliverable acceptance criteria)?
+3. **Clarifications Already Answered by RFP Text:**
+   * *Licensee Access Refusal:* Answered by TOR 7.2; consultant immediately reports obstruction to Customs authorities for statutory action; no police action or direct enforcement is undertaken by consultant.
+   * *Enforcement Authority:* Answered by TOR 5.5 and TOR 10.4; consultant does not seize goods, issue show-cause notices, or demand recoveries.
+   * *PRAL/PSW Extraction Turnaround:* Answered by TOR 5.4; three working days from requisition.
+   * *Deliverable Review Durations:* Answered by TOR 6; FBR reviews within 14 days, consultant responds within 7 days.
+   * *Licensee Non-Response:* Answered by TOR 5.6; 7 days provided to respond; failure to respond does not halt report finalisation.
+
+### B. Evidence Candidates from the Firm Database
+*Proposals submitted; completion and client permission unverified - not for client text.*
+
+| Client | Sector | Service | Proposal Submitted |
+| :--- | :--- | :--- | :--- |
+| Paypoint Digital | Fintech | IT Audit | 2025-01-29 |
+| Sindhu Telecom | Telecom | IT Audit | 2024-12-16 |
+| Paypoint Digital | Fintech | Internal Controls Review | 2024-10-02 |
+| Meharban Microfinance | Banking | IT Audit | 2024-09-13 |
+| Falcon Mobile | Telecom | IT Audit | 2024-07-11 |
+| Meharban Microfinance | Banking | Internal Controls Review | 2024-05-25 |
+| Noor Pharma | Healthcare | Internal Controls Review | 2024-04-09 |
+| Insaaf Insurance | Insurance | Internal Controls Review | 2024-01-12 |
+| Rahgir Freight | Logistics | IT Audit | 2023-02-02 |
+| Falcon Mobile | Telecom | IT Audit | 2023-01-14 |
+
+*Assessment of Database Matches against RFP Experience Categories:*
+* **Category 1 (Firm Practice Years):** Database records do not evidence firm registration age. ICAP registration certificate must be sourced manually.
+* **Category 2 (Public-Sector / Government Engagements):** No matching record. All records in the database represent private/commercial entities. Government engagements must be manually supplied.
+* **Category 3 (Customs / Bonded Warehousing / Stock Reconciliation):** No matching record. Rahgir Freight represents logistics IT audit, not customs bonded stock reconciliation. Manual input required.
+* **Category 4 (Multilateral / Corporate Engagements):** Corporate proposals are present (e.g. Noor Pharma, Insaaf Insurance, Rahgir Freight), but these are unverified proposal submissions without evidence of completed contracts or client references. Must be verified and completed client certificates attached manually.
+
+### C. Candidate Staff Seen in the Database
+*Suggestions only - qualifications unverified against RFP minimums.*
+* Danish Khan (Associate)
+* Usman Tariq (Consultant)
+* Bilal Raza (Senior Consultant)
+* Hira Siddiqui (Manager)
+
+*Note:* None of these individuals have verified FCA status (15+ years) for Engagement Partner, CA qualification (8+ years) for Team Leader, or specific indirect tax / customs credentials. Key expert CVs must be sourced and validated outside this proposal database.
+
+### D. Pricing Context
+*Won Proposals Context from Internal Database:*
+* Count: 4 won proposals.
+* Range: Minimum fee PKR 1,260,000; Average fee PKR 1,692,500; Maximum fee PKR 1,930,000.
+* Average Duration: 9.5 weeks.
+* *Comparability Assessment:* **Not comparable.** The database records cover corporate internal controls reviews of 4 to 16 weeks duration for single entities. Lot 5 comprises 72 geographically dispersed private bonded warehouse sites across Sindh and Balochistan requiring physical visits, forensic data analytics over three years of transactions, 90 days of execution, and 12 months of legal witness support. 
+* *Award Mechanism:* Under Principal Method Open Competitive Bidding, the selection uses Least Cost Based Selection (LCBS) among technically qualified bidders scoring at least 70/100 overall and 50% in each category (PDS Item 15).
+
+### E. Items that Came from Outside the RFP
+The following operational items were introduced as proposed parameters and tagged accordingly in sections 1 to 8 (total 5 tags):
+1. Methodological parameter: Stratified random sampling using a 95% confidence level and 5% tolerable error for residual transaction testing.
+2. Analytics technique: Automated script verification comparing WeBOC export hash sums to test data completeness.
+3. Equipment: Calibrated laser distance meters and optical barcode scanners for physical inventory counts.
+4. Deployment structure: Four dedicated mobile audit teams deployed simultaneously across regional clusters in Sindh and Balochistan.
+5. Security standard: AES-256 encrypted storage media for secure electronic working paper retention.
+
+### F. Submission Checklist
+* [ ] Form TP-1: Technical Proposal Submission Form completed, signed, and stamped.
+* [ ] Form TP-2: Firm continuous practice evidence (ICAP registration showing >= 15 years practice).
+* [ ] Form TP-3: Experience schedules with completion certificates for Categories 2, 3, and 4.
+* [ ] Form TP-4: Methodology narrative, risk-control matrix, and work plan aligned to Lot 5.
+* [ ] Form TP-5: Key personnel summary mapping the 6 required specialist roles.
+* [ ] Form TP-6: Key expert CVs signed by proposed individuals, verifying qualification years.
+* [ ] Form TP-7: Conflict of interest disclosure and lot-specific independence declaration under ITB 27.
+* [ ] Form TP-8: Declaration of eligibility, non-debarment, and litigation history.
+* [ ] Form TP-9: Joint Venture documentation (if applicable).
+* [ ] Form TP-10: Detailed personnel deployment schedule matching 90-day execution timeframe.
+* [ ] Form TP-11: Signed Integrity Pact on prescribed format.
+* [ ] Bid Security: Instrument of PKR 500,000 for Lot 5 issued in favour of Federal Board of Revenue, scanned copy uploaded on EPADS v2.0, and original physical instrument delivered to Room 506, Fifth Floor, FBR House by November 16, 2026, 11:00 AM PST.
+* [ ] Financial Envelope: Form FP 1 to FP 4 uploaded separately on EPADS v2.0 with absolutely no financial or remuneration figures in the technical envelope.

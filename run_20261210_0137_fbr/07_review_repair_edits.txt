@@ -1,0 +1,40 @@
+<<<FIND
+Our methodology provides three structural differentiators:
+>>>REPLACE
+The proposed methodology incorporates three core technical features:
+<<<END
+<<<FIND
+Outputs include site-specific compliance checklists, confirmed baseline universes, and regulatory matrix logs retained in the Stage 1 audit file.
+>>>REPLACE
+Outputs include site-specific compliance checklists, confirmed baseline universes, and [PROPOSED: regulatory matrix logs; team to confirm] retained in the [PROPOSED: Stage 1 audit file; team to confirm].
+<<<END
+<<<FIND
+Jointly signed count sheets, photographic logs, gate passes, delivery orders, and quantitative GD bridge schedules.
+>>>REPLACE
+Jointly signed count sheets, [PROPOSED: photographic logs; team to confirm], gate passes, delivery orders, and quantitative GD bridge schedules.
+<<<END
+<<<FIND
+Statutory rate comparison sheets, ex-bond GD extracts, valuation assessments, and tax difference schedules.
+>>>REPLACE
+[PROPOSED: Statutory rate comparison sheets; team to confirm], ex-bond GD extracts, valuation assessments, and [PROPOSED: tax difference schedules; team to confirm].
+<<<END
+<<<FIND
+Bank guarantee register, verified WeBOC transfer GDs, financial institution confirmations, and security reconciliation logs.
+>>>REPLACE
+[PROPOSED: Bank guarantee register; team to confirm], verified WeBOC transfer GDs, [PROPOSED: financial institution confirmations; team to confirm], and [PROPOSED: security reconciliation logs; team to confirm].
+<<<END
+<<<FIND
+Written access refusal report, communication proofs, Customs officer witness memorandum, and formal site coverage sheet.
+>>>REPLACE
+[PROPOSED: Written access refusal report; team to confirm], communication proofs, [PROPOSED: Customs officer witness memorandum; team to confirm], and site coverage record (PDF page 87, TOR 10.6).
+<<<END
+<<<FIND
+Data extraction reconciliation logs, control total sign-offs, data verification scripts, and PRAL transmission slips.
+>>>REPLACE
+Data extraction reconciliation logs, [PROPOSED: control total sign-offs; team to confirm], data verification scripts, and [PROPOSED: PRAL transmission slips; team to confirm].
+<<<END
+<<<FIND
+The audit team is structured to fulfil every qualification and experience threshold mandated by Section 5.4 and Categories 6 and 7 of the RFP:
+>>>REPLACE
+The audit team is structured to address the qualification and experience thresholds mandated by Section 5.4 and Categories 6 and 7 of the RFP [MANUAL INPUT REQUIRED: evidence]:
+<<<END
